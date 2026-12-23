@@ -1,4 +1,4 @@
-# 🔐 SOC Monitor — Outil de surveillance et de détection de sécurité
+#  SOC Monitor — Outil de surveillance et de détection de sécurité
 
 **SOC Monitor** est un projet personnel développé en Python permettant de collecter, analyser et surveiller des événements de sécurité provenant de plusieurs fichiers de logs.
 
